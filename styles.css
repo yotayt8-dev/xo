@@ -1,0 +1,134 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: #000000;
+  color: white;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 5px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+
+
+.cell:hover {
+  background: #000000;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #2c2c2c;
+  font-size: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: white;
+}
+
+/* لون X */
+.cell.x {
+  color: #f70000; 
+}
+
+/* لون O */
+.cell.o {
+  color: #001aff; 
+}
+
+.cell.win {
+  background: #28a745 !important; 
+  color: white;
+  position: relative;
+}
+
+
+
+.cell.win {
+  background: #28a745 !important; /* أخضر للمربعات الرابحة */
+  color: white;
+  position: relative;
+}
+
+.cell.win::after {
+  content: "";
+  position: absolute;
+  width: 120%;
+  height: 5px;
+  background: red; 
+  top: 50%;
+  left: -10%;
+}
+
+button{
+    color: #ff4d4d;
+}
+
+
+h4{
+    color: #000000;
+}
+
+h1{
+   color: #000000; 
+}
+
+#scoreboard {
+  font-size: 24px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+#scoreX {
+  color: #ff0000; 
+  font-weight: bold;
+}
+
+#scoreO {
+  color: #001aff; 
+  font-weight: bold;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+
+  background-image: url("image/IMG_2981.jpg");
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat;  
+  min-height: 100vh;
+}
+
+.board {
+  background: rgba(0, 255, 34, 0.507); 
+  padding: 15px;
+  border-radius: 15px;
+  display: inline-grid;
+}
+
+h4{
+  font-weight: 60px;
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+
